@@ -1,7 +1,7 @@
 <h1 align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="./portfolio-hero-static.svg">
-    <img src="./profile-banner.svg" alt="Kirollos Adel, full-stack .NET engineer building Tetrarchia" width="100%">
+    <img src="./portfolio-hero.svg" alt="Kirollos Adel, full-stack .NET engineer building Tetrarchia" width="100%">
   </picture>
 </h1>
 
