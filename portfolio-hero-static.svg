@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="318" viewBox="0 0 1100 318">
+  <defs>
+    <linearGradient id="panel" x2="1" y2="1">
+      <stop stop-color="#102025"/>
+      <stop offset=".55" stop-color="#10191e"/>
+      <stop offset="1" stop-color="#101e23"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#39d8bd" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#39d8bd" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="signal" x2="1" y2="1">
+      <stop stop-color="#86f3d7"/>
+      <stop offset="1" stop-color="#51b2c1"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0v24" fill="none" stroke="#8aa9b2" stroke-opacity=".12"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1100" height="318" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1100" height="318" fill="url(#panel)"/>
+    <ellipse cx="858" cy="150" rx="252" ry="226" fill="url(#glow)"/>
+    <path d="M619 0h481v318H520l99-150z" fill="url(#grid)"/>
+    <path d="M0 272h1100" stroke="#385259"/>
+    <path d="M64 63h39" stroke="#86f3d7" stroke-width="3" stroke-linecap="round"/>
+    <text x="118" y="70" fill="#a8c6cc" font-family="Consolas, monospace" font-size="21" font-weight="700" letter-spacing="3">TETRARCHIA</text>
+    <text x="61" y="160" fill="#f3fbfa" font-family="Segoe UI, Arial, sans-serif" font-size="80" font-weight="700" letter-spacing="-3">Kirollos Adel</text>
+    <text x="65" y="212" fill="#9de9dc" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="500">Full-stack .NET engineer</text>
+    <text x="65" y="301" fill="#a9c5ca" font-family="Consolas, monospace" font-size="18" letter-spacing="2">IDENTITY / REAL-TIME / SELF-HOSTED SOFTWARE</text>
+
+    <g fill="none" stroke="#5d8990" stroke-width="1.3" stroke-opacity=".62">
+      <path d="M655 92h87l60 36m108 0 60-36h74m-389 120h87l60-36m108 0 60 36h74"/>
+      <path d="M855 51v42m0 118v39M746 152h52m115 0h59"/>
+      <path d="m855 65 88 50v74l-88 50-88-50v-74z"/>
+    </g>
+    <g class="trace" fill="none" stroke="url(#signal)" stroke-width="2.4" stroke-linecap="round">
+      <path pathLength="1" d="M655 92h87l60 36"/>
+      <path pathLength="1" d="M1044 212h-74l-60-36"/>
+    </g>
+    <g class="trace secondary" fill="none" stroke="#e4a477" stroke-width="2.4" stroke-linecap="round">
+      <path pathLength="1" d="M655 212h87l60-36"/>
+      <path pathLength="1" d="M1044 92h-74l-60 36"/>
+    </g>
+    <path d="m855 92 57 33v54l-57 33-57-33v-54z" fill="#142f35" stroke="#7bd9d0" stroke-width="1.5"/>
+    <path d="m855 113 35 20v37l-35 21-35-21v-37z" fill="#1c4748" stroke="#9ee9d8" stroke-width="1.3"/>
+    <path d="m855 128 21 12v24l-21 12-21-12v-24z" fill="#8df5d9"/>
+    <path d="M855 151v25m-21-36 21 11 21-11" fill="none" stroke="#3a8d84" stroke-width="1.1"/>
+    <g class="nodes" stroke="#132126" stroke-width="3">
+      <circle cx="655" cy="92" r="6" fill="#8df5d9"/>
+      <circle cx="1044" cy="212" r="6" fill="#8df5d9"/>
+      <circle cx="655" cy="212" r="6" fill="#e4a477"/>
+      <circle cx="1044" cy="92" r="6" fill="#e4a477"/>
+    </g>
+  </g>
+  <rect x=".5" y=".5" width="1099" height="317" rx="21.5" fill="none" stroke="#49656a"/>
+</svg>
